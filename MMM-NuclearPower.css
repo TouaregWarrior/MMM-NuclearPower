@@ -1,0 +1,17 @@
+.MMM-NuclearPower header { text-align:left; }
+.np-panel { max-width:100%; text-align:left; font-weight:300; line-height:1.55; font-variant-numeric:tabular-nums; container-type:inline-size; }
+.np-summary { display:flex; justify-content:space-between; }
+.np-detail { display:grid; grid-template-columns:42fr 28fr 30fr; text-align:left; }
+.np-detail > :last-child { text-align:right; }
+.np-summary,.np-detail { align-items:baseline; gap:4px; font-size:min(.9em,4.2cqw); }
+.np-summary { margin-bottom:7px; }
+.np-summary .bright { font-size:1.38em; }
+.np-row { display:grid; grid-template-columns:31% 19% 25% 25%; font-size:min(1em,4.6cqw); }
+.np-row > :nth-child(n+2) { text-align:right; }
+.np-head,.np-note { font-size:min(.78em,3.7cqw); color:#999; }
+.np-head { border-bottom:1px solid #444; padding-bottom:3px; margin-bottom:4px; }
+.np-note,.np-outages { margin-top:9px; }
+.np-muted { color:#aaa; }
+.np-colour .np-Online { color:#80c99a; }
+.np-colour .np-Partial,.np-colour .np-Reduced { color:#e8c66b; }
+.np-colour .np-Offline { color:#e68a80; }

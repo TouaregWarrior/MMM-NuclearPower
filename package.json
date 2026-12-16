@@ -1,0 +1,24 @@
+{
+  "name": "mmm-nuclearpower",
+  "version": "1.0.0",
+  "description": "British nuclear station output and outage dates for MagicMirror\u00b2.",
+  "main": "MMM-NuclearPower.js",
+  "author": "TouaregWarrior",
+  "license": "MIT",
+  "keywords": [
+    "nuclear",
+    "energy",
+    "electricity",
+    "uk"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TouaregWarrior/MMM-NuclearPower.git"
+  }
+}
