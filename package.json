@@ -1,6 +1,7 @@
 {
   "name": "mmm-nuclearpower",
   "version": "1.0.0",
+  "type": "commonjs",
   "description": "British nuclear station output and outage dates for MagicMirror\u00b2.",
   "main": "MMM-NuclearPower.js",
   "author": "TouaregWarrior",
