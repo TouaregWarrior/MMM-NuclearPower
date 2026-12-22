@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MMM-NuclearPower",
+  "description": "Settings inside the MagicMirror² module's config object.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "width": {
+      "description": "Panel width as a CSS value or a number of pixels.",
+      "default": "450px",
+      "oneOf": [
+        { "type": "string", "pattern": "\\S" },
+        { "type": "number", "exclusiveMinimum": 0 }
+      ]
+    },
+    "updateInterval": {
+      "description": "Delay between EDF checks in milliseconds. Minimum 5 minutes, default 30 minutes.",
+      "type": "integer",
+      "minimum": 300000,
+      "maximum": 2147483647,
+      "default": 1800000
+    },
+    "useColour": {
+      "description": "Use colour for station status and warnings.",
+      "type": "boolean",
+      "default": true
+    },
+    "showOutages": {
+      "description": "List outages and expected return dates when available.",
+      "type": "boolean",
+      "default": true
+    },
+    "showSummary": {
+      "description": "Show combined net output and generating reactor count.",
+      "type": "boolean",
+      "default": true
+    },
+    "stations": {
+      "description": "Select stations to display. Leave empty to include all five.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": ["Hartlepool", "Heysham 1", "Heysham 2", "Sizewell B", "Torness"]
+      },
+      "default": []
+    }
+  }
+}
